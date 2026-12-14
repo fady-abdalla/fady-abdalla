@@ -15,7 +15,7 @@ Computer Science (Cyber Security) student at Asia Pacific University (APU), Mala
 | [ctf-challenges](https://github.com/fady-abdalla/ctf-challenges) | CTF challenges I solved in cryptography, forensics and reverse engineering |
 | [packet-tracer-labs](https://github.com/fady-abdalla/packet-tracer-labs) | My Cisco Packet Tracer network for the SRE module |
 | [cybernex-systems-development](https://github.com/fady-abdalla/cybernex-systems-development) | Systems development plan I led as group leader: Agile sprints, requirements, design, testing and rollout |
-| [travel-planner](https://github.com/fady-abdalla/travel-planner) | AI travel planner to make trips to Asia easy and affordable for Arab travellers |
+| [travel-planner](https://github.com/fady-abdalla/travel-planner) | AI travel planner that builds a full trip across Asia: destinations for your budget, flight and hotel prices, and a day-by-day plan |
 
 ## Currently
 Looking for a cyber security internship.
