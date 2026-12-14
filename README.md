@@ -5,7 +5,7 @@ Computer Science (Cyber Security) student at Asia Pacific University (APU), Mala
 ## What I work on
 - **Security:** digital forensics, CTF challenges (cryptography, steganography, reverse engineering), secure systems
 - **Networking:** switching, routing, VLANs and wireless in Cisco Packet Tracer
-- **Software:** Java (Swing, OOP), HTML, CSS and JavaScript
+- **Software:** Java (Swing, OOP), HTML, CSS and JavaScript, and planning systems with Agile
 
 ## Projects
 | Project | What it is |
@@ -13,7 +13,8 @@ Computer Science (Cyber Security) student at Asia Pacific University (APU), Mala
 | [hospital-management-system](https://github.com/fady-abdalla/hospital-management-system) | Full Java hospital system my team and I built, with role-based access, triage, beds, billing and 3 languages |
 | [digital-forensics-investigation](https://github.com/fady-abdalla/digital-forensics-investigation) | Team investigation of an infected Windows 10 machine: RAM and disk capture, Volatility and Autopsy |
 | [ctf-challenges](https://github.com/fady-abdalla/ctf-challenges) | CTF challenges I solved in cryptography, forensics and reverse engineering |
-| [packet-tracer-labs](https://github.com/fady-abdalla/packet-tracer-labs) | My Cisco Packet Tracer networks and labs |
+| [packet-tracer-labs](https://github.com/fady-abdalla/packet-tracer-labs) | My Cisco Packet Tracer network for the SRE module |
+| [cybernex-systems-development](https://github.com/fady-abdalla/cybernex-systems-development) | Systems development plan I led as group leader: Agile sprints, requirements, design, testing and rollout |
 | [travel-planner](https://github.com/fady-abdalla/travel-planner) | AI travel planner to make trips to Asia easy and affordable for Arab travellers |
 
 ## Currently
